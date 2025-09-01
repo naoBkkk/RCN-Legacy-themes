@@ -1,0 +1,348 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 15 | Scripts: 6 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.ScreenGui
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.ScreenGui.MainFrame
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(64, 64, 64);
+G2L["2"]["Size"] = UDim2.new(0, 404, 0, 461);
+G2L["2"]["Position"] = UDim2.new(0.1015, 0, 0.06161, 0);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(21, 45, 255);
+G2L["2"]["Name"] = [[MainFrame]];
+
+
+-- StarterGui.ScreenGui.MainFrame.ImageLabel
+G2L["3"] = Instance.new("ImageLabel", G2L["2"]);
+G2L["3"]["BorderSizePixel"] = 0;
+G2L["3"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- [ERROR] cannot convert ImageContent, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
+G2L["3"]["Image"] = [[rbxassetid://110815551214212]];
+G2L["3"]["Size"] = UDim2.new(0, 91, 0, 102);
+G2L["3"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.ScreenGui.MainFrame.UIGradient
+G2L["4"] = Instance.new("UIGradient", G2L["2"]);
+G2L["4"]["Rotation"] = -133;
+G2L["4"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(54, 40, 162)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.ScreenGui.MainFrame.TextBox
+G2L["5"] = Instance.new("TextBox", G2L["2"]);
+G2L["5"]["CursorPosition"] = -1;
+G2L["5"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5"]["BorderSizePixel"] = 0;
+G2L["5"]["TextWrapped"] = true;
+G2L["5"]["TextSize"] = 25;
+G2L["5"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["5"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["5"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["5"]["Size"] = UDim2.new(0, 299, 0, 358);
+G2L["5"]["Position"] = UDim2.new(0.22525, 0, 0.02386, 0);
+G2L["5"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5"]["Text"] = [[]];
+G2L["5"]["BackgroundTransparency"] = 0.6;
+
+
+-- StarterGui.ScreenGui.MainFrame.Execute
+G2L["6"] = Instance.new("TextButton", G2L["2"]);
+G2L["6"]["BorderSizePixel"] = 0;
+G2L["6"]["TextSize"] = 38;
+G2L["6"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["BackgroundColor3"] = Color3.fromRGB(20, 26, 40);
+G2L["6"]["FontFace"] = Font.new([[rbxasset://fonts/families/Merriweather.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6"]["Size"] = UDim2.new(0, 163, 0, 39);
+G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["Text"] = [[Execute]];
+G2L["6"]["Name"] = [[Execute]];
+G2L["6"]["Position"] = UDim2.new(0.06931, 0, 0.85249, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.Execute.LocalScript
+G2L["7"] = Instance.new("LocalScript", G2L["6"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.Clear
+G2L["8"] = Instance.new("TextButton", G2L["2"]);
+G2L["8"]["BorderSizePixel"] = 0;
+G2L["8"]["TextSize"] = 38;
+G2L["8"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["BackgroundColor3"] = Color3.fromRGB(20, 26, 40);
+G2L["8"]["FontFace"] = Font.new([[rbxasset://fonts/families/Merriweather.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["8"]["Size"] = UDim2.new(0, 163, 0, 39);
+G2L["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["Text"] = [[Clear]];
+G2L["8"]["Name"] = [[Clear]];
+G2L["8"]["Position"] = UDim2.new(0.53218, 0, 0.85249, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.Clear.LocalScript
+G2L["9"] = Instance.new("LocalScript", G2L["8"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.ImageButton
+G2L["a"] = Instance.new("ImageButton", G2L["2"]);
+G2L["a"]["BorderSizePixel"] = 0;
+G2L["a"]["ScaleType"] = Enum.ScaleType.Crop;
+G2L["a"]["BackgroundTransparency"] = 0.45;
+-- [ERROR] cannot convert ImageContent, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(40, 40, 40);
+G2L["a"]["Image"] = [[rbxassetid://104488854394631]];
+G2L["a"]["Size"] = UDim2.new(0, 73, 0, 61);
+G2L["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["Position"] = UDim2.new(0.02228, 0, 0.2603, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.ImageButton.LocalScript
+G2L["b"] = Instance.new("LocalScript", G2L["a"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.LocalScript
+G2L["c"] = Instance.new("LocalScript", G2L["2"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextLabel
+G2L["d"] = Instance.new("TextLabel", G2L["2"]);
+G2L["d"]["BorderSizePixel"] = 0;
+G2L["d"]["TextSize"] = 14;
+G2L["d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["d"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["d"]["BackgroundTransparency"] = 1;
+G2L["d"]["Size"] = UDim2.new(0, 200, 0, 26);
+G2L["d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["d"]["Text"] = [[------------- PRESS G TO TOGGLE -------------]];
+G2L["d"]["Position"] = UDim2.new(0.25248, 0, 0.9436, 0);
+
+
+-- StarterGui.ScreenGui.LocalScript
+G2L["e"] = Instance.new("LocalScript", G2L["1"]);
+
+
+
+-- StarterGui.ScreenGui.LocalScript
+G2L["f"] = Instance.new("LocalScript", G2L["1"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.Execute.LocalScript
+local function C_7()
+local script = G2L["7"];
+	local StarterGui = game:GetService("StarterGui")
+	local executeBtn = script.Parent
+	local frame = executeBtn.Parent
+	local textBox = frame:WaitForChild("TextBox")
+	
+	local function notify(title, text)
+		StarterGui:SetCore("SendNotification", {
+			Title = title,
+			Text = text,
+			Duration = 3
+		})
+	end
+	
+	executeBtn.MouseButton1Click:Connect(function()
+		local code = textBox.Text
+		if code == "" then
+			notify("Executor", "No code to run!")
+			return
+		end
+	
+		-- ⚠️ loadstring works in Studio only if LoadStringEnabled is true
+		local success, err = pcall(function()
+			local func = loadstring(code)
+			if func then
+				func()
+			end
+		end)
+	
+		if success then
+			notify("Executor", "Code executed!")
+		else
+			notify("Executor", "Error: " .. tostring(err))
+		end
+	end)
+	
+end;
+task.spawn(C_7);
+-- StarterGui.ScreenGui.MainFrame.Clear.LocalScript
+local function C_9()
+local script = G2L["9"];
+	local StarterGui = game:GetService("StarterGui")
+	local clearBtn = script.Parent
+	local frame = clearBtn.Parent
+	local textBox = frame:WaitForChild("TextBox")
+	
+	local function notify(title, text)
+		StarterGui:SetCore("SendNotification", {
+			Title = title,
+			Text = text,
+			Duration = 3
+		})
+	end
+	
+	clearBtn.MouseButton1Click:Connect(function()
+		textBox.Text = ""
+		notify("Executor", "Textbox cleared!")
+	end)
+	
+end;
+task.spawn(C_9);
+-- StarterGui.ScreenGui.MainFrame.ImageButton.LocalScript
+local function C_b()
+local script = G2L["b"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/naoBkkk/VITR-FINAL-0.4/refs/heads/main/VITR"))()
+	
+	end)
+end;
+task.spawn(C_b);
+-- StarterGui.ScreenGui.MainFrame.LocalScript
+local function C_c()
+local script = G2L["c"];
+	-- LocalScript inside your main Frame
+	local UserInputService = game:GetService("UserInputService")
+	local TweenService = game:GetService("TweenService")
+	
+	local frame = script.Parent
+	local dragging = false
+	local dragInput, dragStart, startPos
+	
+	-- Adjust speed for smoothness
+	local tweenInfo = TweenInfo.new(
+		0.15, -- time (lower = faster, higher = smoother)
+		Enum.EasingStyle.Quad,
+		Enum.EasingDirection.Out
+	)
+	
+	local function update(input)
+		local delta = input.Position - dragStart
+		local goal = UDim2.new(
+			startPos.X.Scale,
+			startPos.X.Offset + delta.X,
+			startPos.Y.Scale,
+			startPos.Y.Offset + delta.Y
+		)
+	
+		-- Tween the frame to new position
+		TweenService:Create(frame, tweenInfo, {Position = goal}):Play()
+	end
+	
+	frame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true
+			dragStart = input.Position
+			startPos = frame.Position
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	frame.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement then
+			dragInput = input
+		end
+	end)
+	
+	UserInputService.InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			update(input)
+		end
+	end)
+	
+end;
+task.spawn(C_c);
+-- StarterGui.ScreenGui.LocalScript
+local function C_e()
+local script = G2L["e"];
+	local gui = script.Parent
+	gui.ResetOnSpawn = false
+end;
+task.spawn(C_e);
+-- StarterGui.ScreenGui.LocalScript
+local function C_f()
+local script = G2L["f"];
+	-- LocalScript inside ScreenGui
+	local UserInputService = game:GetService("UserInputService")
+	local TweenService = game:GetService("TweenService")
+	
+	local gui = script.Parent
+	local frame = gui:WaitForChild("MainFrame")
+	
+	-- Keep GUI after respawn
+	gui.ResetOnSpawn = false
+	
+	-- Original position
+	local originalPos = frame.Position
+	-- Hidden position (off-screen)
+	local hiddenPos = UDim2.new(originalPos.X.Scale, originalPos.X.Offset, -1, 0)
+	
+	-- Start visible
+	frame.Position = originalPos
+	frame.Visible = true
+	
+	-- Tween settings
+	local tweenInfo = TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+	
+	-- Function to hide
+	local function hideFrame()
+		local tween = TweenService:Create(frame, tweenInfo, {Position = hiddenPos})
+		tween:Play()
+		tween.Completed:Connect(function()
+			frame.Visible = false
+		end)
+	end
+	
+	-- Function to show
+	local function showFrame()
+		frame.Visible = true
+		local tween = TweenService:Create(frame, tweenInfo, {Position = originalPos})
+		tween:Play()
+	end
+	
+	-- Toggle function
+	local function toggleFrame()
+		if frame.Visible then
+			hideFrame()
+		else
+			showFrame()
+		end
+	end
+	
+	-- Keybind G
+	UserInputService.InputBegan:Connect(function(input, processed)
+		if processed then return end
+		if input.KeyCode == Enum.KeyCode.G then
+			toggleFrame()
+		end
+	end)
+	
+end;
+task.spawn(C_f);
+
+return G2L["1"], require;
